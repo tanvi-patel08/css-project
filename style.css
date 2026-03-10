@@ -1,0 +1,133 @@
+body{
+    background-color:black;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+
+h1,h2{
+    font-family:'Creepster', cursive;
+    color:red;
+}
+
+
+
+.intro h1{
+    font-weight:bold;
+    text-align:center;
+}
+
+.intro p{
+    font-size:18px;
+}
+
+.intro a{
+    color:blue;
+    text-decoration:none;
+}
+
+
+
+
+.box-model{
+    width:200px;
+    height:200px;
+    border:3px solid red;
+    padding:10px;
+    margin:20px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+
+
+.flex-container{
+    display:flex;
+    justify-content:space-between;
+    margin:40px;
+}
+
+.flex-box{
+    background:red;
+    padding:30px;
+    width:100px;
+}
+
+
+
+
+ul{
+    list-style:none;
+}
+
+li{
+    padding:10px;
+}
+
+
+
+li::before{
+    content:"⚡ ";
+    color:red;
+}
+
+
+
+li:hover{
+    background:#222;
+}
+
+
+
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:250px;
+    margin:auto;
+}
+
+input{
+    padding:10px;
+    margin:10px 0;
+    border:2px solid red;
+}
+
+
+
+input:focus{
+    background:#222;
+    color:white;
+}
+
+button{
+    padding:10px;
+    background:red;
+    border:none;
+    color:white;
+}
+
+
+.background-box{
+    width:300px;
+    height:200px;
+    margin:40px auto;
+    border:3px solid red;
+    border-radius:20px;
+
+    background-image:url("./img.jpg");
+    background-size:cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+
+.icon-section i{
+    color:red;
+    font-size:30px;
+}
